@@ -1,4 +1,4 @@
 # Welcome to the sample wiki!
-  # 楽するWordプロジェクト
-    # wikiとか
+## 楽するWordプロジェクト
+### wikiとか
 - Githubのwiki
